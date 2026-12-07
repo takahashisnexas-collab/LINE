@@ -1,0 +1,138 @@
+{
+  "body": {
+    "type": "box",
+    "layout": "vertical",
+    "contents": [
+      {
+        "url": "https://plus.hachidori.io/hdupload/image_warehouse/normal_image/IMG101314/20260713051333.png",
+        "size": "full",
+        "type": "image",
+        "position": "absolute",
+        "offsetEnd": "0px",
+        "offsetTop": "0px",
+        "aspectMode": "cover",
+        "aspectRatio": "2:6",
+        "offsetStart": "0px"
+      },
+      {
+        "type": "box",
+        "layout": "baseline",
+        "contents": [
+          {
+            "flex": 0,
+            "size": "xs",
+            "text": "CUSTOMER SURVEY",
+            "type": "text",
+            "color": "#C8A96A",
+            "weight": "bold"
+          }
+        ]
+      },
+      {
+        "type": "separator",
+        "color": "#D8C28A",
+        "margin": "md"
+      },
+      {
+        "size": "xxl",
+        "text": "アンケートのご協力をお願いいたします",
+        "type": "text",
+        "wrap": true,
+        "color": "#16263C",
+        "margin": "md",
+        "weight": "bold"
+      },
+      {
+        "size": "sm",
+        "text": "回答期限：2027年2月28日",
+        "type": "text",
+        "wrap": true,
+        "color": "#16263C",
+        "margin": "md",
+        "lineSpacing": "4px"
+      },
+      {
+        "size": "sm",
+        "text": "皆様のお声をお聞かせください。",
+        "type": "text",
+        "wrap": true,
+        "color": "#16263C",
+        "margin": "md",
+        "lineSpacing": "4px"
+      },
+      {
+        "size": "sm",
+        "text": "いただいたご意見を今後のサービスづくりに活かしてまいります。",
+        "type": "text",
+        "wrap": true,
+        "color": "#16263C",
+        "margin": "none"
+      }
+    ],
+    "paddingEnd": "18px",
+    "paddingTop": "20px",
+    "paddingStart": "18px",
+    "paddingBottom": "0px",
+    "backgroundColor": "#F7F7F5"
+  },
+  "size": "giga",
+  "type": "bubble",
+  "footer": {
+    "flex": 0,
+    "type": "box",
+    "layout": "horizontal",
+    "spacing": "md",
+    "contents": [
+      {
+        "url": "https://plus.hachidori.io/hdupload/image_warehouse/normal_image/IMG101314/20260713051333.png",
+        "size": "full",
+        "type": "image",
+        "position": "absolute",
+        "offsetEnd": "0px",
+        "offsetTop": "0px",
+        "aspectMode": "cover",
+        "aspectRatio": "20:18",
+        "offsetStart": "0px"
+      },
+      {
+        "type": "box",
+        "layout": "vertical",
+        "contents": [
+          {
+            "type": "box",
+            "layout": "vertical",
+            "contents": [
+              {
+                "type": "button",
+                "color": "#16263C",
+                "style": "link",
+                "action": {
+                  "type": "postback",
+                  "data": "＞アンケートフォーム",
+                  "label": "【📮アンケートに回答する】",
+                  "displayText": "アンケートに回答する"
+                },
+                "height": "sm"
+              }
+            ],
+            "cornerRadius": "11px",
+            "backgroundColor": "#FFFFFF"
+          }
+        ],
+        "background": {
+          "type": "linearGradient",
+          "angle": "90deg",
+          "endColor": "#E6D6A8",
+          "startColor": "#C8A96A"
+        },
+        "paddingAll": "0.7px",
+        "cornerRadius": "12px"
+      }
+    ],
+    "paddingEnd": "16px",
+    "paddingTop": "12px",
+    "paddingStart": "16px",
+    "paddingBottom": "18px",
+    "backgroundColor": "#F7F7F5"
+  }
+}
