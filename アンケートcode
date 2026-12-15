@@ -131,12 +131,6 @@
         "paddingAll": "1.5px",
         "cornerRadius": "12px",
         "backgroundColor": "#FFFFFF",
-        "background": {
-          "type": "linearGradient",
-          "angle": "90deg",
-          "startColor": "#C8A96A",
-          "endColor": "#C8A96A"
-        },
         "contents": [
           {
             "type": "image",
@@ -178,6 +172,7 @@
   "styles": {
     "footer": {
       "separatorColor": "#C8A96A"
-    }
+    },
+    "hero": {}
   }
 }
