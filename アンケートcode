@@ -1,1 +1,183 @@
-{"body":{"type":"box","layout":"vertical","contents":[{"size":"xl","text":"設立から10年を迎えた今、","type":"text","wrap":true,"color":"#16263C","weight":"bold"},{"size":"xl","text":"ぜひ皆さまのお声をお聞かせください","type":"text","wrap":true,"color":"#16263C","weight":"bold"},{"type":"box","layout":"vertical","margin":"md","spacing":"none","contents":[{"type":"box","layout":"horizontal","spacing":"sm","contents":[{"flex":0,"size":"sm","text":"回答期限：","type":"text","wrap":true,"color":"#aaaaaa"},{"flex":1,"size":"sm","text":"2027年1月31日","type":"text","wrap":true,"color":"#16263C"}]},{"type":"box","layout":"horizontal","spacing":"sm","contents":[{"flex":0,"size":"sm","text":"所要時間：","type":"text","wrap":true,"color":"#aaaaaa"},{"flex":1,"size":"sm","text":"最短1分","type":"text","wrap":true,"color":"#16263C"}]},{"type":"box","layout":"vertical","margin":"sm","contents":[{"size":"sm","text":"公式LINE開設後、初めてのアンケートです。","type":"text","wrap":true,"color":"#16263C","margin":"sm"},{"size":"sm","text":"当社とのお取引や担当者・サポートへのご満足度、今後お届けする情報や交流機会について、皆さまのお声をお聞かせください。","type":"text","wrap":true,"color":"#16263C","margin":"sm"},{"size":"sm","text":"良い点も、厳しいご指摘も、どちらも大切に受け止め、今後のサービスづくりに活かしてまいります。","type":"text","wrap":true,"color":"#16263C","margin":"sm"}]}]}],"paddingTop":"10px","paddingBottom":"3px"},"hero":{"url":"https://github.com/takahashisnexas-collab/LINE/blob/main/logo-yokonaga.png?raw=true","size":"full","type":"image","action":{"uri":"https://line.me/","type":"uri"},"aspectMode":"cover","aspectRatio":"18:9"},"size":"giga","type":"bubble","footer":{"type":"box","layout":"vertical","contents":[{"type":"box","layout":"vertical","contents":[{"type":"box","layout":"vertical","contents":[{"type":"button","color":"#16263C","style":"link","action":{"uri":"https://forms.gle/panuZZd7JkUgDmZz5","type":"uri","label":"【✍️アンケートに回答する】"},"height":"md"}],"cornerRadius":"11px","backgroundColor":"#FFFFFF"}],"background":{"type":"linearGradient","angle":"90deg","endColor":"#C8A96A","startColor":"#C8A96A"},"paddingAll":"1.5px","cornerRadius":"12px","backgroundColor":"#FFFFFF"}]},"styles":{"body":{},"footer":{"separatorColor":"#C8A96A"}}}
+{
+  "type": "bubble",
+  "size": "giga",
+  "hero": {
+    "type": "image",
+    "url": "https://github.com/takahashisnexas-collab/LINE/blob/main/logo-yokonaga.png?raw=true",
+    "size": "full",
+    "aspectRatio": "18:9",
+    "aspectMode": "cover",
+    "action": {
+      "type": "uri",
+      "uri": "https://line.me/"
+    }
+  },
+  "body": {
+    "type": "box",
+    "layout": "vertical",
+    "paddingTop": "10px",
+    "paddingBottom": "3px",
+    "contents": [
+      {
+        "type": "text",
+        "text": "設立から10年を迎えた今、",
+        "size": "xl",
+        "weight": "bold",
+        "color": "#16263C",
+        "wrap": true
+      },
+      {
+        "type": "text",
+        "text": "ぜひ皆さまのお声をお聞かせください",
+        "size": "xl",
+        "weight": "bold",
+        "color": "#16263C",
+        "wrap": true
+      },
+      {
+        "type": "box",
+        "layout": "vertical",
+        "margin": "md",
+        "spacing": "none",
+        "contents": [
+          {
+            "type": "box",
+            "layout": "horizontal",
+            "spacing": "sm",
+            "contents": [
+              {
+                "type": "text",
+                "text": "回答期限：",
+                "size": "sm",
+                "color": "#aaaaaa",
+                "flex": 0,
+                "wrap": true
+              },
+              {
+                "type": "text",
+                "text": "2027年1月31日",
+                "size": "sm",
+                "color": "#16263C",
+                "flex": 1,
+                "wrap": true
+              }
+            ]
+          },
+          {
+            "type": "box",
+            "layout": "horizontal",
+            "spacing": "sm",
+            "contents": [
+              {
+                "type": "text",
+                "text": "所要時間：",
+                "size": "sm",
+                "color": "#aaaaaa",
+                "flex": 0,
+                "wrap": true
+              },
+              {
+                "type": "text",
+                "text": "最短1分",
+                "size": "sm",
+                "color": "#16263C",
+                "flex": 1,
+                "wrap": true
+              }
+            ]
+          },
+          {
+            "type": "box",
+            "layout": "vertical",
+            "margin": "sm",
+            "contents": [
+              {
+                "type": "text",
+                "text": "公式LINE開設後、初めてのアンケートです。",
+                "size": "sm",
+                "color": "#16263C",
+                "margin": "sm",
+                "wrap": true
+              },
+              {
+                "type": "text",
+                "text": "当社とのお取引や担当者・サポートへのご満足度、今後お届けする情報や交流機会について、皆さまのお声をお聞かせください。",
+                "size": "sm",
+                "color": "#16263C",
+                "margin": "sm",
+                "wrap": true
+              },
+              {
+                "type": "text",
+                "text": "良い点も、厳しいご指摘も、どちらも大切に受け止め、今後のサービスづくりに活かしてまいります。",
+                "size": "sm",
+                "color": "#16263C",
+                "margin": "sm",
+                "wrap": true
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "type": "box",
+    "layout": "vertical",
+    "contents": [
+      {
+        "type": "box",
+        "layout": "vertical",
+        "paddingAll": "1.5px",
+        "cornerRadius": "12px",
+        "backgroundColor": "#FFFFFF",
+        "background": {
+          "type": "linearGradient",
+          "angle": "90deg",
+          "startColor": "#C8A96A",
+          "endColor": "#C8A96A"
+        },
+        "contents": [
+          {
+            "type": "image",
+            "url": "https://github.com/takahashisnexas-collab/LINE/blob/main/gold.jpg?raw=true",
+            "size": "full",
+            "aspectRatio": "1024:170",
+            "aspectMode": "cover"
+          },
+          {
+            "type": "box",
+            "layout": "vertical",
+            "position": "absolute",
+            "offsetTop": "0px",
+            "offsetBottom": "0px",
+            "offsetStart": "0px",
+            "offsetEnd": "0px",
+            "justifyContent": "center",
+            "cornerRadius": "11px",
+            "action": {
+              "type": "uri",
+              "label": "アンケートに回答する",
+              "uri": "https://forms.gle/panuZZd7JkUgDmZz5"
+            },
+            "contents": [
+              {
+                "type": "text",
+                "text": "【✍️アンケートに回答する】",
+                "size": "md",
+                "weight": "bold",
+                "color": "#0B1A36",
+                "align": "center"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "styles": {
+    "footer": {
+      "separatorColor": "#C8A96A"
+    }
+  }
+}
